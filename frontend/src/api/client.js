@@ -6,7 +6,7 @@ export const api = axios.create({
   headers: { 'Content-Type': 'application/json' },
 });
 
-const TOKEN_KEY = 'crm.token';  
+const TOKEN_KEY = 'crm.token';
 
 export const tokenStore = {
   get: () => localStorage.getItem(TOKEN_KEY),
