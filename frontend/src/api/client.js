@@ -2,7 +2,7 @@ import axios from 'axios';
 import { notify, extractMessage } from '../lib/notify.js';
 
 export const api = axios.create({
-  baseURL: '/api',
+  baseURL: 'https://crm-5-i2w4.onrender.com/api',
   headers: { 'Content-Type': 'application/json' },
 });
 
