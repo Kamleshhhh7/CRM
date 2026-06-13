@@ -26,7 +26,11 @@ export default function Login() {
       const user = mode === 'login'
         ? await login(username, password)
         : await register(username, password, name);
-      toast.success(mode === 'login' ? `Welcome back, ${user.name || user.username}!` : 'Account created — welcome!');
+toast.success(
+  mode === 'login'
+    ? `Welcome back, ${user?.name || user?.username || 'User'}!`
+    : 'Account created — welcome!'
+);
       nav(from, { replace: true });
     } catch (e) {
       setErr(extractMessage(e, 'Something went wrong'));
